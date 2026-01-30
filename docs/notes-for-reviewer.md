@@ -140,7 +140,7 @@ Utilicé IA como apoyo para investigar soluciones, corregir errores y generar do
 La primera estructura del proyecto la hice manualmente a partir de Figma, pero los nombres de clases se volvieron inmanejables. Decidí rehacer la estructura usando IA junto con mi `agents.md`, manteniendo el control de las decisiones.
 
 El proyecto original está aquí:  
-Página web, Repositorio
+[Página web](https://mercedes-lp-old.netlify.app/), [Repositorio](https://github.com/candytale55/mercedes-lp)
 
 ---
 
