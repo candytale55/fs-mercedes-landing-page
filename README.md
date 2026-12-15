@@ -169,5 +169,3 @@ Toda la documentación del proyecto se encuentra en `/docs`, salvo `agents.md`, 
 
 - **Diseño en Figma**: https://www.figma.com/design/rNClWJKvueW7qQDXWrtzSg/PROYECTO1
 - **Programa del Curso**: https://thepowertech.es/rock-the-code
-
-TESTING
