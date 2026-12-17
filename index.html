@@ -366,20 +366,22 @@
           Sign up for our newsletter
         </h2>
 
+        <p>Demo form. Your email stays in this browser and no message is sent.</p>
+
         <form class="newsletter-form" id="newsletter-form">
           <!-- Visual Wrapper for the Pill Input -->
 
           <div class="form-group">
             <div class="newsletter-sign-up-pill">
               <label for="newsletter-email" class="sr-only">Email address</label>
-              <input id="newsletter-email" name="email" type="email" autocomplete="email" placeholder="you@example.com"
+              <input id="newsletter-email" type="email" autocomplete="email" placeholder="you@example.com"
                 required>
-              <button class="btn" type="submit">Subscribe</button>
+              <button class="btn" type="submit" disabled>Subscribe</button>
             </div>
           </div>
 
           <div class="form-check">
-            <input id="newsletter-consent" name="consent" type="checkbox" required>
+            <input id="newsletter-consent" type="checkbox" required>
             <label for="newsletter-consent">
               By signing up, I agree to the
               <a class="link" href="#newsletter">privacy policy</a>.
@@ -491,10 +493,10 @@
       </button>
 
       <h2 class="section-title" id="newsletter-modal-title">
-        Check your inbox
+        Demo complete
       </h2>
       <p id="newsletter-modal-desc">
-        Please confirm your subscription using the link we sent you.
+        The form was validated locally. No subscription was created.
       </p>
 
       <button class="btn btn-dark modal-ok" type="button">OK</button>
