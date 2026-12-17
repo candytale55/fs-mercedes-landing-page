@@ -86,7 +86,7 @@ footer {
 }
 
 /* Footer link hover state - Brightens to white for feedback */
-.footer .link:hover {
+.footer a.link:hover {
   color: var(--color-text-inverse); /* Changes from muted to full white */
   text-decoration: none; /* No underline for cleaner look */
 }

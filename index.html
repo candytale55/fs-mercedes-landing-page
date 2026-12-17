@@ -86,11 +86,11 @@
 
 <body>
   <!-- ===== Header ===== -->
-  <header class="header">
+  <header id="top" class="header">
     <div class="container gutter header-layout">
       <!-- Primary Navigation -->
       <nav class="main-nav" aria-label="Primary navigation">
-        <a class="logo-link" href="#primary-menu" aria-label="Mercedes-Benz home">
+        <a class="logo-link" href="#top" aria-label="Mercedes-Benz home">
           <img class="logo" src="./src/images/icon-mercedes.svg" alt="Mercedes-Benz three-pointed star logo">
         </a>
 
@@ -119,14 +119,14 @@
       <nav class="secondary-nav" aria-label="Account and shopping">
         <ul class="secondary-nav-list">
           <li>
-            <a class="icon-link" href="#primary-menu" aria-label="Access your account">
+            <span class="icon-link">
               <img class="icon" src="./src/images/user-icon.png" alt="User account">
-            </a>
+            </span>
           </li>
           <li>
-            <a class="icon-link" href="#primary-menu" aria-label="View shopping bag">
+            <span class="icon-link">
               <img class="icon" src="./src/images/shopping-bag-icon.png" alt="Shopping bag">
-            </a>
+            </span>
           </li>
           <li>
             <!-- Burger Menu Button -->
@@ -383,8 +383,7 @@
           <div class="form-check">
             <input id="newsletter-consent" type="checkbox" required>
             <label for="newsletter-consent">
-              By signing up, I agree to the
-              <a class="link" href="#newsletter">privacy policy</a>.
+              I agree to try this demo form.
             </label>
           </div>
         </form>
@@ -399,29 +398,29 @@
       <div class="social">
         <ul class="social-list" aria-label="Social media">
           <li>
-            <a class="icon-link" href="#social-list" aria-label="Visit our Facebook page">
+            <span class="icon-link">
               <img class="icon" src="./src/images/icon-facebook.svg" alt="Facebook">
-            </a>
+            </span>
           </li>
           <li>
-            <a class="icon-link" href="#social-list" aria-label="Follow us on Instagram">
+            <span class="icon-link">
               <img class="icon" src="./src/images/icon-instagram.svg" alt="Instagram">
-            </a>
+            </span>
           </li>
           <li>
-            <a class="icon-link" href="#social-list" aria-label="Watch our videos on YouTube">
+            <span class="icon-link">
               <img class="icon" src="./src/images/icon-youtube.svg" alt="YouTube">
-            </a>
+            </span>
           </li>
           <li>
-            <a class="icon-link" href="#social-list" aria-label="Connect with us on LinkedIn">
+            <span class="icon-link">
               <img class="icon" src="./src/images/icon-linkedin.svg" alt="LinkedIn">
-            </a>
+            </span>
           </li>
           <li>
-            <a class="icon-link" href="#social-list" aria-label="Follow us on TikTok">
+            <span class="icon-link">
               <img class="icon" src="./src/images/icon-tiktok.svg" alt="TikTok">
-            </a>
+            </span>
           </li>
         </ul>
       </div>
@@ -429,57 +428,57 @@
       <!-- Footer Navigation Grid -->
       <div id="footer-nav-grid" class="section footer-nav-grid">
         <!-- Explorer Navigation -->
-        <nav class="footer-nav" aria-label="Explorer">
+        <div class="footer-nav">
           <h3 class="footer-title">Explorer</h3>
           <ul>
             <li>
-              <a class="link" href="#footer-nav-grid">Electric Bikes</a>
+              <span class="link">Electric Bikes</span>
             </li>
-            <li><a class="link" href="#footer-nav-grid">City Bikes</a></li>
-            <li><a class="link" href="#footer-nav-grid">Kids' Bikes</a></li>
-            <li><a class="link" href="#footer-nav-grid">Accessories</a></li>
-            <li><a class="link" href="#footer-nav-grid">Outlet</a></li>
-            <li><a class="link" href="#footer-nav-grid">Business</a></li>
+            <li><span class="link">City Bikes</span></li>
+            <li><span class="link">Kids' Bikes</span></li>
+            <li><span class="link">Accessories</span></li>
+            <li><span class="link">Outlet</span></li>
+            <li><span class="link">Business</span></li>
             <li>
-              <a class="link" href="#footer-nav-grid">Insurance Electric</a>
+              <span class="link">Insurance Electric</span>
             </li>
-            <li><a class="link" href="#footer-nav-grid">Size Guide</a></li>
+            <li><span class="link">Size Guide</span></li>
           </ul>
-        </nav>
+        </div>
 
         <!-- About Navigation -->
-        <nav class="footer-nav" aria-label="About">
+        <div class="footer-nav">
           <h3 class="footer-title">About</h3>
           <ul>
-            <li><a class="link" href="#footer-nav-grid">About Us</a></li>
-            <li><a class="link" href="#footer-nav-grid">Journal</a></li>
-            <li><a class="link" href="#footer-nav-grid">Reviews</a></li>
-            <li><a class="link" href="#footer-nav-grid">Press</a></li>
-            <li><a class="link" href="#footer-nav-grid">Jobs</a></li>
+            <li><span class="link">About Us</span></li>
+            <li><span class="link">Journal</span></li>
+            <li><span class="link">Reviews</span></li>
+            <li><span class="link">Press</span></li>
+            <li><span class="link">Jobs</span></li>
           </ul>
-        </nav>
+        </div>
 
         <!-- Help Navigation -->
-        <nav class="footer-nav" aria-label="Help">
+        <div class="footer-nav">
           <h3 class="footer-title">Help</h3>
           <ul>
-            <li><a class="link" href="#footer-nav-grid">Contact</a></li>
-            <li><a class="link" href="#footer-nav-grid">FAQ</a></li>
-            <li><a class="link" href="#footer-nav-grid">Delivery</a></li>
+            <li><span class="link">Contact</span></li>
+            <li><span class="link">FAQ</span></li>
+            <li><span class="link">Delivery</span></li>
             <li>
-              <a class="link" href="#footer-nav-grid">Assembly & manuals</a>
+              <span class="link">Assembly & manuals</span>
             </li>
             <li>
-              <a class="link" href="#footer-nav-grid">Payment options</a>
+              <span class="link">Payment options</span>
             </li>
             <li>
-              <a class="link" href="#footer-nav-grid">Privacy policy</a>
+              <span class="link">Privacy policy</span>
             </li>
             <li>
-              <a class="link" href="#footer-nav-grid">Terms & conditions</a>
+              <span class="link">Terms & conditions</span>
             </li>
           </ul>
-        </nav>
+        </div>
       </div>
     </div>
   </footer>
