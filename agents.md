@@ -142,9 +142,8 @@ No `href="#"` in final delivery.
 
 ## 11. Documentation
 
-- `/docs/structure.md` → Emmet-like DOM structure
-- `/docs/design-decisions.md` → short explanation of key choices
-- `/docs/notes-for-review.md` → notes for the teacher / reviewer
+- `/docs/emmet-structure.md` → Emmet-like DOM structure
+- `/docs/notes-for-reviewer.md` → coursework notes and design decisions
 - `/docs/shots/` → screenshots (validator, responsive views)
 
 ---

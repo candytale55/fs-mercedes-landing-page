@@ -86,11 +86,11 @@
 
 <body>
   <!-- ===== Header ===== -->
-  <header class="header">
+  <header id="top" class="header">
     <div class="container gutter header-layout">
       <!-- Primary Navigation -->
       <nav class="main-nav" aria-label="Primary navigation">
-        <a class="logo-link" href="#primary-menu" aria-label="Mercedes-Benz home">
+        <a class="logo-link" href="#top" aria-label="Mercedes-Benz home">
           <img class="logo" src="./src/images/icon-mercedes.svg" alt="Mercedes-Benz three-pointed star logo">
         </a>
 
@@ -119,14 +119,14 @@
       <nav class="secondary-nav" aria-label="Account and shopping">
         <ul class="secondary-nav-list">
           <li>
-            <a class="icon-link" href="#primary-menu" aria-label="Access your account">
+            <span class="icon-link">
               <img class="icon" src="./src/images/user-icon.png" alt="User account">
-            </a>
+            </span>
           </li>
           <li>
-            <a class="icon-link" href="#primary-menu" aria-label="View shopping bag">
+            <span class="icon-link">
               <img class="icon" src="./src/images/shopping-bag-icon.png" alt="Shopping bag">
-            </a>
+            </span>
           </li>
           <li>
             <!-- Burger Menu Button -->
@@ -213,7 +213,7 @@
           <!-- Electric Sports Coupe -->
           <article class="card product-card">
             <h3 class="card-title">Electric</h3>
-            <p class="card-subtitle">Mercedes GLC SUV</p>
+            <p class="card-subtitle">Mercedes-Benz sports coupé</p>
             <img class="card-media" src="./src/images/mercedes-benz-silver-sports-coupe.png"
               alt="Silver Mercedes-Benz sports coupe, front-side view.">
             <div class="card-footer">
@@ -301,7 +301,7 @@
       <img class="hero-image" src="./src/images/mercedes-maybach-red-luxury-sedan.png"
         alt="Metallic red Mercedes-Maybach S-Class luxury sedan parked on modern white terrace overlooking ocean at sunset, rear three-quarter view showcasing elegant proportions and chrome details">
       <div class="container gutter stack">
-        <h2 class="section-title">Red as tentation</h2>
+        <h2 class="section-title">Red as temptation</h2>
         <p>
           Good design is what drives us, and we're proud to share that
           Mercedes-Maybach has already won the prestigious Best Design Award
@@ -366,23 +366,24 @@
           Sign up for our newsletter
         </h2>
 
+        <p>Demo form. Your email stays in this browser and no message is sent.</p>
+
         <form class="newsletter-form" id="newsletter-form">
           <!-- Visual Wrapper for the Pill Input -->
 
           <div class="form-group">
             <div class="newsletter-sign-up-pill">
               <label for="newsletter-email" class="sr-only">Email address</label>
-              <input id="newsletter-email" name="email" type="email" autocomplete="email" placeholder="you@example.com"
+              <input id="newsletter-email" type="email" autocomplete="email" placeholder="you@example.com"
                 required>
-              <button class="btn" type="submit">Subscribe</button>
+              <button class="btn" type="submit" disabled>Subscribe</button>
             </div>
           </div>
 
           <div class="form-check">
-            <input id="newsletter-consent" name="consent" type="checkbox" required>
+            <input id="newsletter-consent" type="checkbox" required>
             <label for="newsletter-consent">
-              By signing up, I agree to the
-              <a class="link" href="#newsletter">privacy policy</a>.
+              I agree to try this demo form.
             </label>
           </div>
         </form>
@@ -397,29 +398,29 @@
       <div class="social">
         <ul class="social-list" aria-label="Social media">
           <li>
-            <a class="icon-link" href="#social-list" aria-label="Visit our Facebook page">
+            <span class="icon-link">
               <img class="icon" src="./src/images/icon-facebook.svg" alt="Facebook">
-            </a>
+            </span>
           </li>
           <li>
-            <a class="icon-link" href="#social-list" aria-label="Follow us on Instagram">
+            <span class="icon-link">
               <img class="icon" src="./src/images/icon-instagram.svg" alt="Instagram">
-            </a>
+            </span>
           </li>
           <li>
-            <a class="icon-link" href="#social-list" aria-label="Watch our videos on YouTube">
+            <span class="icon-link">
               <img class="icon" src="./src/images/icon-youtube.svg" alt="YouTube">
-            </a>
+            </span>
           </li>
           <li>
-            <a class="icon-link" href="#social-list" aria-label="Connect with us on LinkedIn">
+            <span class="icon-link">
               <img class="icon" src="./src/images/icon-linkedin.svg" alt="LinkedIn">
-            </a>
+            </span>
           </li>
           <li>
-            <a class="icon-link" href="#social-list" aria-label="Follow us on TikTok">
+            <span class="icon-link">
               <img class="icon" src="./src/images/icon-tiktok.svg" alt="TikTok">
-            </a>
+            </span>
           </li>
         </ul>
       </div>
@@ -427,57 +428,57 @@
       <!-- Footer Navigation Grid -->
       <div id="footer-nav-grid" class="section footer-nav-grid">
         <!-- Explorer Navigation -->
-        <nav class="footer-nav" aria-label="Explorer">
+        <div class="footer-nav">
           <h3 class="footer-title">Explorer</h3>
           <ul>
             <li>
-              <a class="link" href="#footer-nav-grid">Electric Bikes</a>
+              <span class="link">Electric Bikes</span>
             </li>
-            <li><a class="link" href="#footer-nav-grid">City Bikes</a></li>
-            <li><a class="link" href="#footer-nav-grid">Kids' Bikes</a></li>
-            <li><a class="link" href="#footer-nav-grid">Accessories</a></li>
-            <li><a class="link" href="#footer-nav-grid">Outlet</a></li>
-            <li><a class="link" href="#footer-nav-grid">Business</a></li>
+            <li><span class="link">City Bikes</span></li>
+            <li><span class="link">Kids' Bikes</span></li>
+            <li><span class="link">Accessories</span></li>
+            <li><span class="link">Outlet</span></li>
+            <li><span class="link">Business</span></li>
             <li>
-              <a class="link" href="#footer-nav-grid">Insurance Electric</a>
+              <span class="link">Insurance Electric</span>
             </li>
-            <li><a class="link" href="#footer-nav-grid">Size Guide</a></li>
+            <li><span class="link">Size Guide</span></li>
           </ul>
-        </nav>
+        </div>
 
         <!-- About Navigation -->
-        <nav class="footer-nav" aria-label="About">
+        <div class="footer-nav">
           <h3 class="footer-title">About</h3>
           <ul>
-            <li><a class="link" href="#footer-nav-grid">About Us</a></li>
-            <li><a class="link" href="#footer-nav-grid">Journal</a></li>
-            <li><a class="link" href="#footer-nav-grid">Reviews</a></li>
-            <li><a class="link" href="#footer-nav-grid">Press</a></li>
-            <li><a class="link" href="#footer-nav-grid">Jobs</a></li>
+            <li><span class="link">About Us</span></li>
+            <li><span class="link">Journal</span></li>
+            <li><span class="link">Reviews</span></li>
+            <li><span class="link">Press</span></li>
+            <li><span class="link">Jobs</span></li>
           </ul>
-        </nav>
+        </div>
 
         <!-- Help Navigation -->
-        <nav class="footer-nav" aria-label="Help">
+        <div class="footer-nav">
           <h3 class="footer-title">Help</h3>
           <ul>
-            <li><a class="link" href="#footer-nav-grid">Contact</a></li>
-            <li><a class="link" href="#footer-nav-grid">FAQ</a></li>
-            <li><a class="link" href="#footer-nav-grid">Delivery</a></li>
+            <li><span class="link">Contact</span></li>
+            <li><span class="link">FAQ</span></li>
+            <li><span class="link">Delivery</span></li>
             <li>
-              <a class="link" href="#footer-nav-grid">Assembly & manuals</a>
+              <span class="link">Assembly & manuals</span>
             </li>
             <li>
-              <a class="link" href="#footer-nav-grid">Payment options</a>
+              <span class="link">Payment options</span>
             </li>
             <li>
-              <a class="link" href="#footer-nav-grid">Privacy policy</a>
+              <span class="link">Privacy policy</span>
             </li>
             <li>
-              <a class="link" href="#footer-nav-grid">Terms & conditions</a>
+              <span class="link">Terms & conditions</span>
             </li>
           </ul>
-        </nav>
+        </div>
       </div>
     </div>
   </footer>
@@ -491,10 +492,10 @@
       </button>
 
       <h2 class="section-title" id="newsletter-modal-title">
-        Check your inbox
+        Demo complete
       </h2>
       <p id="newsletter-modal-desc">
-        Please confirm your subscription using the link we sent you.
+        The form was validated locally. No subscription was created.
       </p>
 
       <button class="btn btn-dark modal-ok" type="button">OK</button>

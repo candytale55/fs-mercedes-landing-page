@@ -158,6 +158,8 @@ document.addEventListener('DOMContentLoaded', () => {
         openModal();
     });
 
+    form.querySelector('button[type="submit"]').disabled = false;
+
     closeBtn?.addEventListener("click", closeModal);
     okBtn?.addEventListener("click", closeModal);
 
