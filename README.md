@@ -4,7 +4,7 @@
 
 ## Description
 
-A fully responsive, static landing page that presents the Mercedes-Benz vehicle lineup and overall brand experience. The site includes an immersive hero section, an interactive car gallery with multiple models and color options, Maybach highlights, a dealership locator, and a newsletter signup form.
+An independent academic project featuring a responsive Mercedes-Benz-themed landing page. It includes a hero, a static vehicle gallery with decorative color swatches, Maybach highlights, an illustrative dealership map with a link to the official locator, and a simulated newsletter form. The demo validates inputs in the browser and sends no email.
 
 The project is built with semantic HTML5, modern CSS layout techniques (Grid and Flexbox), and a small amount of JavaScript to add interactivity where it makes sense.
 
@@ -90,7 +90,7 @@ All project documentation lives in the `/docs` folder, except for `agents.md`, w
 
 ## Descripción
 
-Landing page estática y completamente responsive que presenta la línea de vehículos y la experiencia de marca de Mercedes-Benz. Incluye una sección hero inmersiva, una galería interactiva de autos con distintos modelos y variantes de color, secciones destacadas de Maybach, un localizador de concesionarios con mapa y un formulario de suscripción a newsletter.
+Proyecto académico independiente con una landing page adaptable inspirada en Mercedes-Benz. Incluye una sección principal, una galería estática con muestras de color decorativas, secciones de Maybach, un mapa ilustrativo con enlace al buscador oficial de concesionarios y un formulario de newsletter simulado. La demo valida los campos en el navegador y no envía correos.
 
 El proyecto está construido con HTML5 semántico, layouts modernos en CSS (Grid y Flexbox) y una cantidad mínima de JavaScript para añadir interactividad de forma controlada.
 

@@ -145,6 +145,8 @@ El proyecto original está aquí:
 ---
 
 ## Requisitos del proyecto
+
+> Review note: This section preserves the original coursework notes. WCAG AA conformance has not been independently verified. The dialog moves and restores keyboard focus, but it does not trap it.
 [↑ Volver al índice](#índice)
 
 ### ✅ Uso correcto de variables CSS
